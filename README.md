@@ -386,8 +386,7 @@ AI
 | **Ayesh**  | Backend Lead                     |
 | **Kartik** | Database Lead                    |
 | **Manik**  | AI/ML Lead                       |
-| **Aarav**  | System Integration & Domain Lead |
-| **Yukti**  | UI/UX & Design Lead              |
+| **Chirag** | System Integration & Domain Lead |              |
 
 ---
 

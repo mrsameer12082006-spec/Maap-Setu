@@ -326,27 +326,27 @@ Potential security measures include:
 # 🏗️ High-Level Architecture
 
 ```text
-                    ┌──────────────────────┐
-                    │      Frontend        │
-                    │   Web / Mobile UI    │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │      Backend API     │
-                    │ Authentication       │
-                    │ Workflow Management  │
-                    │ Verification         │
-                    │ Certificates         │
-                    └──────────┬───────────┘
-                               │
-              ┌────────────────┼────────────────┐
-              │                │                │
-              ▼                ▼                ▼
-        ┌──────────┐     ┌───────────┐    ┌──────────┐
-
-        │          │     │  Module   │    │          │
-        └──────────┘     └───────────┘    └──────────┘
+                    ┌──────────────────────────┐
+                    │         Frontend         │
+                    │  React + Vite + Tailwind │
+                    └────────────┬─────────────┘
+                                 │
+                                 ▼
+                    ┌──────────────────────────┐
+                    │   Backend & Edge Layer   │
+                    │  Supabase Auth & RBAC    │
+                    │  Workflow & LGD Routing  │
+                    │  OIML MPE & Verification │
+                    │  Signed QR Certificates  │
+                    └────────────┬─────────────┘
+                                 │
+              ┌──────────────────┼──────────────────┐
+              │                  │                  │
+              ▼                  ▼                  ▼
+     ┌────────────────┐ ┌────────────────┐ ┌────────────────┐
+     │   PostgreSQL   │ │ Edge Functions │ │    Storage     │
+     │  Tables & RLS  │ │  Deno Runtime  │ │ Evidence Files │
+     └────────────────┘ └────────────────┘ └────────────────┘
 ```
 
 ---

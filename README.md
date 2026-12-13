@@ -6,6 +6,21 @@
 
 ---
 
+## ⚡ Quick Start & Judge Guide
+
+```bash
+npm run install:frontend
+cp frontend/.env.example frontend/.env.local   # Add your Supabase URL & publishable key
+npm run dev                                   # Starts at http://localhost:3000
+```
+
+- **[SETUP.md](./SETUP.md)** — Full local & Supabase installation instructions (migrations, Edge Functions, seeding)
+- **[DEMO.md](./DEMO.md)** — Judge walkthrough & ready-to-use demo credentials for all roles
+- **[ARCHITECTURE.md](./ARCHITECTURE.md)** — Repository layout, RLS, LGD jurisdiction routing & certificate signing
+- **[LICENSE](./LICENSE)** — MIT License
+
+---
+
 ## 📌 About the Project
 
 **MaapSetu** is a secure digital platform designed to streamline and manage the verification and re-verification lifecycle of weighing and measuring instruments under the Legal Metrology framework.
@@ -82,6 +97,25 @@ QR Verification
        ▼
 Expiry & Re-verification Tracking
 ```
+
+---
+
+# 📸 Application Screenshots
+
+### 1. Landing Page
+![MaapSetu Landing Page](./docs/screenshots/01-landing-page.png)
+
+### 2. Business Owner Portal (`/business`)
+![Business Owner Dashboard](./docs/screenshots/02-business-dashboard.png)
+
+### 3. LMD Administrator Portal (`/lmd`)
+![LMD Administrator Dashboard](./docs/screenshots/03-lmd-dashboard.png)
+
+### 4. LMO / GATC Verification Officer Portal (`/officer`)
+![Officer Dashboard](./docs/screenshots/04-officer-dashboard.png)
+
+### 5. Public QR Certificate Verification (`/verify/:certId`)
+![Public Certificate Verification](./docs/screenshots/05-certificate-verification.png)
 
 ---
 

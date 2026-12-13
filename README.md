@@ -3,7 +3,6 @@
 ### Digital Verification & Certification Platform for Weighing and Measuring Instruments
 
 **Team Delmora**
-**Smart India Hackathon 2026 — Problem Statement 26036**
 
 ---
 
@@ -20,8 +19,6 @@ Instead of relying heavily on fragmented/manual processes for applications, sche
 ---
 
 ## 🎯 Problem Statement
-
-### SIH 26036
 
 **Development of an Online Verification System for Weighing and Measuring Instruments**
 
@@ -386,8 +383,7 @@ AI
 | **Ayesh**  | Backend Lead                     |
 | **Kartik** | Database Lead                    |
 | **Manik**  | AI/ML Lead                       |
-| **Aarav**  | System Integration & Domain Lead |
-| **Yukti**  | UI/UX & Design Lead              |
+| **Chirag** | System Integration & Domain Lead |
 
 ---
 
@@ -423,7 +419,7 @@ AI
 
 # 🗺️ Development Roadmap
 
-## Phase 1 — Internal SIH Prototype
+## Phase 1 — Core Prototype
 
 Focus on the complete core workflow:
 
@@ -443,9 +439,9 @@ Focus on the complete core workflow:
 
 ---
 
-## Phase 2 — Post Internal Selection
+## Phase 2 — Extended Enhancements
 
-After the internal round, the platform can be enhanced with:
+In the next phase, the platform can be enhanced with:
 
 
 * [ ] Instrument digital identity
@@ -523,9 +519,7 @@ This creates greater transparency, easier compliance, better record management a
 
 ---
 
-# 📌 Problem Statement
-
-**SIH Problem Statement ID:** 26036
+# 📌 Project Overview
 
 **Title:** Development of an Online Verification System for Weighing and Measuring Instruments
 

@@ -48,6 +48,8 @@ MaapSetu/
 ### 3. OIML R76-1 & Legal Metrology Rules 2011 MPE Engine
 - `frontend/src/utils/oimlMpeCalculator.js` computes Maximum Permissible Errors (MPE) for Initial Verification, Periodic Re-verification (`1.0x`), and In-Service Inspection (`2.0x`) directly in the officer verification workflow.
 
-### 4. Tamper-Evident Digital Certificates
-- `supabase/functions/_shared/certificateSigning.ts` builds a deterministic, length-prefixed canonical payload (`CERTIFICATE_VERSION = 'v2'`) and signs it with `CERT_SIGNING_KEY`.
-- `verify-certificate` recomputes the payload hash/signature using constant-time comparison so forged or altered certificates are immediately flagged.
+### 4. Tamper-Evident Digital Certificates (SHA-256 + HMAC-SHA256)
+- `supabase/functions/_shared/certificateSigning.ts` builds a deterministic, byte-length-prefixed canonical payload across 19 normalized certificate fields (`CERTIFICATE_VERSION = 'v2'`).
+- **SHA-256 Content Hashing (`hashPayload`):** Computes a SHA-256 digest of the canonical payload to fingerprint the exact certificate data.
+- **HMAC-SHA256 Signing (`signPayload`):** Signs the canonical payload using the server-side `CERT_SIGNING_KEY` secret during certificate issuance (`generate-certificate` / `submit-verification`).
+- **Constant-Time Verification (`timingSafeEqual`):** `verify-certificate` recomputes the SHA-256 hash and HMAC-SHA256 signature on lookup, immediately flagging any forged or modified certificate data.

@@ -236,6 +236,15 @@ After a successful verification, MaapSetu can generate a digital verification ce
 
 The QR code provides a convenient way to access and verify the certificate information.
 
+### Tamper-Proof Cryptographic Hashing & Signing
+
+Every issued certificate is protected against forgery or post-issuance tampering inside Supabase Edge Functions (`certificateSigning.ts`):
+
+1. **Canonical Serialization (`v2`):** All 19 core certificate fields (certificate ID, instrument details, owner, authority, seal number, QR token, and dates) are serialized in a fixed, byte-length-prefixed canonical format.
+2. **SHA-256 Content Hashing:** A **SHA-256** digest is generated over the canonical certificate payload.
+3. **HMAC-SHA256 Signature:** The canonical payload is signed with a server-side `CERT_SIGNING_KEY` secret using **HMAC-SHA256**.
+4. **Constant-Time Verification:** During QR verification, `verify-certificate` recomputes both the SHA-256 hash and HMAC-SHA256 signature using constant-time comparison (`timingSafeEqual`) so any altered field is immediately flagged.
+
 ---
 
 # 🔎 QR-Based Certificate Verification
